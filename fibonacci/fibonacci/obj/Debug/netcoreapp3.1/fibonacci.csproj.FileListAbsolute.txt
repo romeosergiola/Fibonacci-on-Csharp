@@ -1,0 +1,14 @@
+C:\Users\u054781039\source\repos\fibonacci\fibonacci\bin\Debug\netcoreapp3.1\fibonacci.exe
+C:\Users\u054781039\source\repos\fibonacci\fibonacci\bin\Debug\netcoreapp3.1\fibonacci.deps.json
+C:\Users\u054781039\source\repos\fibonacci\fibonacci\bin\Debug\netcoreapp3.1\fibonacci.runtimeconfig.json
+C:\Users\u054781039\source\repos\fibonacci\fibonacci\bin\Debug\netcoreapp3.1\fibonacci.runtimeconfig.dev.json
+C:\Users\u054781039\source\repos\fibonacci\fibonacci\bin\Debug\netcoreapp3.1\fibonacci.dll
+C:\Users\u054781039\source\repos\fibonacci\fibonacci\bin\Debug\netcoreapp3.1\fibonacci.pdb
+C:\Users\u054781039\source\repos\fibonacci\fibonacci\obj\Debug\netcoreapp3.1\fibonacci.csproj.AssemblyReference.cache
+C:\Users\u054781039\source\repos\fibonacci\fibonacci\obj\Debug\netcoreapp3.1\fibonacci.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\u054781039\source\repos\fibonacci\fibonacci\obj\Debug\netcoreapp3.1\fibonacci.AssemblyInfoInputs.cache
+C:\Users\u054781039\source\repos\fibonacci\fibonacci\obj\Debug\netcoreapp3.1\fibonacci.AssemblyInfo.cs
+C:\Users\u054781039\source\repos\fibonacci\fibonacci\obj\Debug\netcoreapp3.1\fibonacci.csproj.CoreCompileInputs.cache
+C:\Users\u054781039\source\repos\fibonacci\fibonacci\obj\Debug\netcoreapp3.1\fibonacci.dll
+C:\Users\u054781039\source\repos\fibonacci\fibonacci\obj\Debug\netcoreapp3.1\fibonacci.pdb
+C:\Users\u054781039\source\repos\fibonacci\fibonacci\obj\Debug\netcoreapp3.1\fibonacci.genruntimeconfig.cache
